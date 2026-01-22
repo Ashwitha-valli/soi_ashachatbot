@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ASHA Public Health Chatbot</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <div class="app-container">
+        <header>
+            <h1>ASHA Health Assistant</h1>
+            <div class="lang-selector">
+                <select id="languageSelect">
+                    <!-- Options populated by JS -->
+                </select>
+            </div>
+        </header>
+        
+        <div class="warning-banner">
+            ⚠️ <strong>DISCLAIMER:</strong> This AI bot is for EDUCATIONAL purposes only. 
+            It does NOT provide medical diagnosis. In emergencies, visit a hospital immediately.
+        </div>
+
+        <div class="chat-container" id="chatContainer">
+            <div class="message bot-message">
+                Hello! Select your language and ask me about Anemia, Pregnancy, Vaccination, Diabetes, or TB.
+            </div>
+        </div>
+
+        <div class="input-area">
+            <input type="text" id="userInput" placeholder="Type your question..." autocomplete="off">
+            <button onclick="sendMessage()">Send</button>
+        </div>
+    </div>
+
+    <script src="/static/script.js"></script>
+</body>
+</html>
