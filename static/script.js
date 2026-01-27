@@ -2,9 +2,7 @@ document.addEventListener('DOMContentLoaded', () => {
     loadLanguages();
 
     document.getElementById('userInput').addEventListener('keypress', function (e) {
-        if (e.key === 'Enter') {
-            sendMessage();
-        }
+        if (e.key === 'Enter') sendMessage();
     });
 });
 
@@ -31,11 +29,9 @@ async function sendMessage() {
 
     const lang = document.getElementById('languageSelect').value;
 
-    // Display user message
     addMessage(text, 'user-message');
     inputField.value = '';
 
-    // Call API
     try {
         const response = await fetch('/api/chat', {
             method: 'POST',
